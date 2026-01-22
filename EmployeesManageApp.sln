@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeesManageApp.Client", "EmployeesManageApp.Client\EmployeesManageApp.Client.csproj", "{DC5C4F6C-7FF9-43FF-B3B9-7C9CE5F74297}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeesManageApp.Server", "EmployeesManageApp.Server\EmployeesManageApp.Server.csproj", "{89C1EB42-4827-410D-9246-C3551B4B3876}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeesManageApp.Shared", "EmployeesManageApp.Shared\EmployeesManageApp.Shared.csproj", "{27480E43-08E4-4A46-8C3B-E5A8FF3EC208}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC5C4F6C-7FF9-43FF-B3B9-7C9CE5F74297}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC5C4F6C-7FF9-43FF-B3B9-7C9CE5F74297}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC5C4F6C-7FF9-43FF-B3B9-7C9CE5F74297}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC5C4F6C-7FF9-43FF-B3B9-7C9CE5F74297}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89C1EB42-4827-410D-9246-C3551B4B3876}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89C1EB42-4827-410D-9246-C3551B4B3876}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89C1EB42-4827-410D-9246-C3551B4B3876}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89C1EB42-4827-410D-9246-C3551B4B3876}.Release|Any CPU.Build.0 = Release|Any CPU
+		{27480E43-08E4-4A46-8C3B-E5A8FF3EC208}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27480E43-08E4-4A46-8C3B-E5A8FF3EC208}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27480E43-08E4-4A46-8C3B-E5A8FF3EC208}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27480E43-08E4-4A46-8C3B-E5A8FF3EC208}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

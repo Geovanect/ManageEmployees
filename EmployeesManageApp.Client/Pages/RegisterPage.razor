@@ -1,0 +1,35 @@
+@using EmployeesManageApp.Client.Services
+@using EmployeesManageApp.Shared.Dtos
+@page "/register"
+
+@inject AuthService AuthService
+<h3>RegisterPage</h3>
+
+<EditForm Model="register" OnValidSubmit="Register">
+    <InputText placeholder="Email" @bind-Value="register.Email"/>
+    <InputText placeholder="Name" @bind-Value="register.Name"/>
+    <InputText placeholder="Lastname" @bind-Value="register.LastName"/>
+    <InputText placeholder="Password" @bind-Value="register.Password"/>
+    <button type="submit">Register</button>
+</EditForm>
+
+@if (!string.IsNullOrEmpty(SuccessMessage))
+{
+    <div class="alert alert-success">
+        @SuccessMessage
+    </div>
+}
+
+@code {
+    RegisterUserDto register = new();
+    string? SuccessMessage;
+
+    async Task Register()
+    {
+        var response = await AuthService.RegisterAsync(register);
+        if (response)
+        {
+            SuccessMessage = "User registred succesfull";
+        }
+    }
+}

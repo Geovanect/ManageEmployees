@@ -1,0 +1,38 @@
+@using EmployeesManageApp.Client.Services
+@using EmployeesManageApp.Shared.Dtos
+@page "/login"
+@inject AuthService _auth
+<h3>Login</h3>
+
+<EditForm Model="login" OnValidSubmit="Login">
+    <InputText class="form-control"
+               placeholder="Email"
+               @bind-Value="login.Email"/>
+    <ValidationMessage For="@(() => login.Email)"/>
+    <InputText class="form-control"
+               type="password"
+               placeholder="Password"
+               @bind-Value="login.Password"/>
+    <ValidationMessage For="@(() => login.Password)"/>
+    <button type="submit">Login</button>
+</EditForm>
+@if (!string.IsNullOrEmpty(SuccessMessage))
+{
+    <div class="alert alert-success">
+        @SuccessMessage
+    </div>
+}
+
+@code {
+    LoginUserDto login = new();
+    string SuccessMessage;
+
+    async Task Login()
+    {
+        var response = await _auth.LoginAsync(login);
+        if (response)
+        {
+            SuccessMessage = "User logged successfull";
+        }
+    }
+}
