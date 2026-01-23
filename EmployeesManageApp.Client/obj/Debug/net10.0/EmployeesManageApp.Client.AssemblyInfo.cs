@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EmployeesManageApp.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2443c11530d2a7f98c1cf113e2d0a101bd78cfaf")]
 [assembly: System.Reflection.AssemblyProductAttribute("EmployeesManageApp.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EmployeesManageApp.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -30,9 +30,6 @@
     async Task Login()
     {
         var response = await _auth.LoginAsync(login);
-        if (response)
-        {
-            SuccessMessage = "User logged successfull";
-        }
+        SuccessMessage = response.AccessToken;
     }
 }

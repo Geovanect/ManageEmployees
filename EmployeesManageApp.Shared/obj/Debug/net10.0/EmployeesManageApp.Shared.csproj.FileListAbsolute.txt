@@ -35,3 +35,4 @@ C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Shared\
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Shared\obj\Debug\net10.0\refint\EmployeesManageApp.Shared.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Shared\obj\Debug\net10.0\EmployeesManageApp.Shared.pdb
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Shared\obj\Debug\net10.0\ref\EmployeesManageApp.Shared.dll
+C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Shared\obj\Debug\net10.0\EmployeesManageApp.Shared.sourcelink.json

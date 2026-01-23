@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "EmployeesManageApp.Client",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-t3gTv+1/VrHNj94GGR9tuJ5PEBdoah8Zm7fpt/2EJmo=",
+    "hash": "sha256-GkdNgralZFQiPjXIW8Ao69f/zohb2rEaDcizTJnkYWM=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.xanz2e7ksm.js"
@@ -53,6 +53,11 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
     ],
     "assembly": [
       {
+        "virtualPath": "Blazored.LocalStorage.wasm",
+        "name": "Blazored.LocalStorage.rtee5ama0k.wasm",
+        "integrity": "sha256-cVAxLiUb8qzzOCkXKHPqqYyCUTBYWMeHuxWMBiceDLc="
+      },
+      {
         "virtualPath": "Microsoft.AspNetCore.Authorization.wasm",
         "name": "Microsoft.AspNetCore.Authorization.f7yamg8acn.wasm",
         "integrity": "sha256-q+EkKN9BLcIwLCOVyaecX4eEO6XppOqATijxWzC6otk="
@@ -61,6 +66,11 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
         "virtualPath": "Microsoft.AspNetCore.Components.wasm",
         "name": "Microsoft.AspNetCore.Components.i180xx2qq9.wasm",
         "integrity": "sha256-SlKk2Iszf1CasiPULCl216i2/uWoh0CI0Z1VbByD88w="
+      },
+      {
+        "virtualPath": "Microsoft.AspNetCore.Components.Authorization.wasm",
+        "name": "Microsoft.AspNetCore.Components.Authorization.ozhgumyz20.wasm",
+        "integrity": "sha256-7GpUQ3u642T/9v+RSM+SIxSRmMOo66CemKrxTJ3EFIo="
       },
       {
         "virtualPath": "Microsoft.AspNetCore.Components.Forms.wasm",
@@ -178,6 +188,26 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
         "integrity": "sha256-qT2aydmmggG8gBaHWUzvrKumK7J9YbGwyd9zdEVWZcA="
       },
       {
+        "virtualPath": "Microsoft.IdentityModel.Abstractions.wasm",
+        "name": "Microsoft.IdentityModel.Abstractions.3cn1svju58.wasm",
+        "integrity": "sha256-Y1T3OGNupfoYqX5AahIYXRsH5L1A4Mqbij8iJL98eOY="
+      },
+      {
+        "virtualPath": "Microsoft.IdentityModel.JsonWebTokens.wasm",
+        "name": "Microsoft.IdentityModel.JsonWebTokens.nppkps8lic.wasm",
+        "integrity": "sha256-1dcAeq3AaDzST6ACUweq5wVp2n/hPxPp2uToTq1KJcU="
+      },
+      {
+        "virtualPath": "Microsoft.IdentityModel.Logging.wasm",
+        "name": "Microsoft.IdentityModel.Logging.y1px7mjjp5.wasm",
+        "integrity": "sha256-FmzPTj7kf+FFe/0X+bmejnJ2jVNTOVhb1+xfWboWsgQ="
+      },
+      {
+        "virtualPath": "Microsoft.IdentityModel.Tokens.wasm",
+        "name": "Microsoft.IdentityModel.Tokens.g6ghpe9b7v.wasm",
+        "integrity": "sha256-2JLWeYWJvIGxX+y5xwEpqisWFUhTMBWW1ZcJLxI0f3U="
+      },
+      {
         "virtualPath": "Microsoft.JSInterop.wasm",
         "name": "Microsoft.JSInterop.kksrzpvoig.wasm",
         "integrity": "sha256-ZMDJB7HAUuoLzQZRYnLkvVVaR0Aqx1O070OL2H0APzs="
@@ -186,6 +216,11 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
         "virtualPath": "Microsoft.JSInterop.WebAssembly.wasm",
         "name": "Microsoft.JSInterop.WebAssembly.9udcqny0aq.wasm",
         "integrity": "sha256-EQfaQose2do/RGDJFP6YWTTeOWA2gufnJurZZZh2XLU="
+      },
+      {
+        "virtualPath": "System.IdentityModel.Tokens.Jwt.wasm",
+        "name": "System.IdentityModel.Tokens.Jwt.0vm101ihq8.wasm",
+        "integrity": "sha256-/C1Xfj/oYNZ53/q4/wod85g+hW3UR5nUrPocjyti+F8="
       },
       {
         "virtualPath": "Microsoft.CSharp.wasm",
@@ -1039,25 +1074,25 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "EmployeesManageApp.Shared.wasm",
-        "name": "EmployeesManageApp.Shared.1t38dai66z.wasm",
-        "integrity": "sha256-RfqjJxCHKU5Wr4eJI2H5jElP8RbFoHr8IvyvkCPZ6U8="
+        "name": "EmployeesManageApp.Shared.4c3a5bc1xr.wasm",
+        "integrity": "sha256-ZGC8blJrY+kkgFmRvfcvnMV32CR6hiCWXAoZHrPkNaQ="
       },
       {
         "virtualPath": "EmployeesManageApp.Client.wasm",
-        "name": "EmployeesManageApp.Client.g7ahlygsx3.wasm",
-        "integrity": "sha256-7EotvKsK8EwCkA/Cmy2SYugk8oKYmqmxJpg0LmsIDSk="
+        "name": "EmployeesManageApp.Client.9i8tpducbz.wasm",
+        "integrity": "sha256-Ub3V4vIQONZx0AgS084n9F3SLEXeOHSJgdyKS5EfQVk="
       }
     ],
     "pdb": [
       {
         "virtualPath": "EmployeesManageApp.Shared.pdb",
-        "name": "EmployeesManageApp.Shared.gqqjko2u00.pdb",
-        "integrity": "sha256-6F3oTFfR0LfnDVknE9BxLQcI6QdPcWaOff7zjHltYOI="
+        "name": "EmployeesManageApp.Shared.2ord62uof1.pdb",
+        "integrity": "sha256-UruloURYRndq24FbufNp3WydWjBtVW4fyZ6+puML804="
       },
       {
         "virtualPath": "EmployeesManageApp.Client.pdb",
-        "name": "EmployeesManageApp.Client.ojnvrgczs3.pdb",
-        "integrity": "sha256-DLw78FRPHjegehOx3gV0y8e/xyvBz+Uq2rn1g5W6qoo="
+        "name": "EmployeesManageApp.Client.jcbc3cb02t.pdb",
+        "integrity": "sha256-jfje4Nc2W3mv2ca11Q2C+n5MjDdRowoKXZtP2NqKFhs="
       }
     ],
     "libraryInitializers": [
