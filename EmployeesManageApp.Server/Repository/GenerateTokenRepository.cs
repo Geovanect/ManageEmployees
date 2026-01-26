@@ -28,7 +28,7 @@ public class GenerateTokenRepository(EmployeesManageDbContext _context, IConfigu
             issuer: _configuration.GetValue<string>("Jwt:Issuer"),
             audience:_configuration.GetValue<string>("Jwt:Audience"),
             claims: claims,
-            expires: DateTime.Now.AddDays(1),
+            expires: DateTime.UtcNow.AddDays(1),
             signingCredentials: creds);
         
         return new JwtSecurityTokenHandler().WriteToken(tokenDescriptor);

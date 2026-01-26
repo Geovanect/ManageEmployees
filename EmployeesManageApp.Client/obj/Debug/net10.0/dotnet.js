@@ -5,7 +5,7 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
   "mainAssemblyName": "EmployeesManageApp.Client",
   "applicationEnvironment": "Development",
   "resources": {
-    "hash": "sha256-GkdNgralZFQiPjXIW8Ao69f/zohb2rEaDcizTJnkYWM=",
+    "hash": "sha256-ywZhie4ba04pcrhvo6EOiKcUE9yez0mMcZ0K1Myuo5I=",
     "jsModuleNative": [
       {
         "name": "dotnet.native.xanz2e7ksm.js"
@@ -1074,25 +1074,25 @@ var e=!1;const t=async()=>WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,
       },
       {
         "virtualPath": "EmployeesManageApp.Shared.wasm",
-        "name": "EmployeesManageApp.Shared.4c3a5bc1xr.wasm",
-        "integrity": "sha256-ZGC8blJrY+kkgFmRvfcvnMV32CR6hiCWXAoZHrPkNaQ="
+        "name": "EmployeesManageApp.Shared.dw38uxm963.wasm",
+        "integrity": "sha256-Q5hcb9eYh2nSsKbHnC83ypKy+0ZaL+tt9TX7sky0MWw="
       },
       {
         "virtualPath": "EmployeesManageApp.Client.wasm",
-        "name": "EmployeesManageApp.Client.9i8tpducbz.wasm",
-        "integrity": "sha256-Ub3V4vIQONZx0AgS084n9F3SLEXeOHSJgdyKS5EfQVk="
+        "name": "EmployeesManageApp.Client.q76yviuxaj.wasm",
+        "integrity": "sha256-CoXtMvcteFfJwmfIS+dz9e8Ca3PvBlq4vUkp5RnmkPc="
       }
     ],
     "pdb": [
       {
         "virtualPath": "EmployeesManageApp.Shared.pdb",
-        "name": "EmployeesManageApp.Shared.2ord62uof1.pdb",
-        "integrity": "sha256-UruloURYRndq24FbufNp3WydWjBtVW4fyZ6+puML804="
+        "name": "EmployeesManageApp.Shared.b6bt6k5f1a.pdb",
+        "integrity": "sha256-04MNsMQ7LOcnGagl0Mof5URqqbSWQHEpmrmYqlhrBbU="
       },
       {
         "virtualPath": "EmployeesManageApp.Client.pdb",
-        "name": "EmployeesManageApp.Client.jcbc3cb02t.pdb",
-        "integrity": "sha256-jfje4Nc2W3mv2ca11Q2C+n5MjDdRowoKXZtP2NqKFhs="
+        "name": "EmployeesManageApp.Client.nsigsald2v.pdb",
+        "integrity": "sha256-2ajYSxxsgLve+qQ3/5VgK+TI7VaX4MkLrq3gstt+WCs="
       }
     ],
     "libraryInitializers": [

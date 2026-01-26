@@ -5,3 +5,8 @@
     margin: 1em 0;
     background-image: url('background.png');
 }
+/* _content/EmployeesManageApp.Shared/Layout/AuthLayout.razor.rz.scp.css */
+.auth-container[b-yjyqwfb0ab]{
+    min-height: 100vh;
+    background: #f5f5f5;
+}

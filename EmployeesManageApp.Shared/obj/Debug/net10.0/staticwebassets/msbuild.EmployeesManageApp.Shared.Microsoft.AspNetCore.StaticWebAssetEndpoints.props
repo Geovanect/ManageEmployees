@@ -12,17 +12,17 @@
       <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"x2rx4ajns0"},{"Name":"integrity","Value":"sha256-WeOKCkI7IdJHs2kCqsKgLfiWX4/sNPbaRUspOLefkCY="},{"Name":"label","Value":"_content/EmployeesManageApp.Shared/background.png"}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"378"},{"Name":"Content-Type","Value":"image/png"},{"Name":"ETag","Value":"\u0022WeOKCkI7IdJHs2kCqsKgLfiWX4/sNPbaRUspOLefkCY=\u0022"},{"Name":"Last-Modified","Value":"Wed, 21 Jan 2026 17:48:13 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/EmployeesManageApp.Shared/EmployeesManageApp.Shared.893kky53nv.bundle.scp.css">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\EmployeesManageApp.Shared.893kky53nv.bundle.scp.css'))</AssetFile>
-      <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"893kky53nv"},{"Name":"integrity","Value":"sha256-fLkxzb7WH7RF1cX8QLtQ565zu/GDA75AUeJUyRR0yVU="},{"Name":"label","Value":"_content/EmployeesManageApp.Shared/EmployeesManageApp.Shared.bundle.scp.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"218"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022fLkxzb7WH7RF1cX8QLtQ565zu/GDA75AUeJUyRR0yVU=\u0022"},{"Name":"Last-Modified","Value":"Wed, 21 Jan 2026 18:07:15 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
-    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/EmployeesManageApp.Shared/EmployeesManageApp.Shared.bundle.scp.css">
-      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\EmployeesManageApp.Shared.893kky53nv.bundle.scp.css'))</AssetFile>
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\EmployeesManageApp.Shared.t18ewe6cg1.bundle.scp.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-fLkxzb7WH7RF1cX8QLtQ565zu/GDA75AUeJUyRR0yVU="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"218"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022fLkxzb7WH7RF1cX8QLtQ565zu/GDA75AUeJUyRR0yVU=\u0022"},{"Name":"Last-Modified","Value":"Wed, 21 Jan 2026 18:07:15 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-QZg86E0lGXJBa/ONpCXZlK7KywTUbjku2v8Zz189\u002Bu0="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"380"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022QZg86E0lGXJBa/ONpCXZlK7KywTUbjku2v8Zz189\u002Bu0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 Jan 2026 14:00:40 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EmployeesManageApp.Shared/EmployeesManageApp.Shared.t18ewe6cg1.bundle.scp.css">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\EmployeesManageApp.Shared.t18ewe6cg1.bundle.scp.css'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"t18ewe6cg1"},{"Name":"integrity","Value":"sha256-QZg86E0lGXJBa/ONpCXZlK7KywTUbjku2v8Zz189\u002Bu0="},{"Name":"label","Value":"_content/EmployeesManageApp.Shared/EmployeesManageApp.Shared.bundle.scp.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"380"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022QZg86E0lGXJBa/ONpCXZlK7KywTUbjku2v8Zz189\u002Bu0=\u0022"},{"Name":"Last-Modified","Value":"Mon, 26 Jan 2026 14:00:40 GMT"},{"Name":"Vary","Value":"Accept-Encoding"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/EmployeesManageApp.Shared/exampleJsInterop.6pqz8bsss0.js">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\exampleJsInterop.js'))</AssetFile>

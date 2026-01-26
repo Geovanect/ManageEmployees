@@ -1,0 +1,14 @@
+@inject NavigationManager NavigationManager
+
+    <p>Click in the button to redirect to Login</p>
+    <button class="btn btn-outline-secondary" @onclick="@Login">Login</button>
+
+
+@code {
+
+    public void Login()
+    {
+        NavigationManager.NavigateTo("login");
+    }
+
+}

@@ -125,7 +125,6 @@ C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\EmployeesManageApp.Server.staticwebassets.runtime.json
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\EmployeesManageApp.Shared.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\EmployeesManageApp.Shared.pdb
-C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\obj\Debug\net10.0\compressed\5c2j6w8d9i-{0}-5ystfw3vdp-5ystfw3vdp.gz
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
@@ -135,3 +134,4 @@ C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
 C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\obj\Debug\net10.0\EmployeesManageApp.Server.sourcelink.json
+C:\Users\User\Desktop\Freecodecamp\EmployeesManageApp\EmployeesManageApp.Server\obj\Debug\net10.0\compressed\5c2j6w8d9i-{0}-eqk7ew3chx-eqk7ew3chx.gz
